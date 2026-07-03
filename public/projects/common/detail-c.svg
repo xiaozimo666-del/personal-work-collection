@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title">
+  <title id="title">Gallery placeholder C</title>
+  <rect width="1200" height="720" fill="#eef5f8" />
+  <rect x="110" y="110" width="420" height="500" rx="32" fill="#bed4df" />
+  <rect x="580" y="110" width="510" height="230" rx="32" fill="#94bccd" />
+  <rect x="580" y="380" width="510" height="230" rx="32" fill="#cfdfe7" />
+</svg>
+

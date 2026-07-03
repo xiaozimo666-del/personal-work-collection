@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">UE Scene Cover</title>
+  <desc id="desc">Placeholder artwork for the UE scene project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0f5f81" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)" />
+  <path d="M0 560L160 420L320 500L500 320L720 420L930 220L1200 420V720H0Z" fill="#153f56" />
+  <path d="M0 640L160 500L320 600L520 390L730 520L930 330L1200 580V720H0Z" fill="#1c6b8c" opacity="0.85" />
+  <text x="120" y="300" fill="#f4fbff" font-size="58" font-family="Segoe UI, Arial, sans-serif">UE Visualization Scene</text>
+  <text x="120" y="368" fill="#b5d9e7" font-size="28" font-family="Segoe UI, Arial, sans-serif">lighting · material tuning · blueprint interaction</text>
+</svg>
+

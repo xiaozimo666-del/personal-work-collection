@@ -1,0 +1,10 @@
+node_modules
+dist
+assets-inbox
+.git
+.agents
+.codex
+preview.log
+preview.err.log
+*.tsbuildinfo
+*.log
